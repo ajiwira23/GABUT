@@ -88,7 +88,7 @@ const sfx = {
   win: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .14, .5)),
   undo: () => tone(500, 0, .15, .5)
 };
-const MAX = 5; // last level
+const MAX = 3; // last level
 
 // ---------- Level ----------
 const run = b => { let n = 0; while (n < b.length && b[b.length - 1 - n] === b[b.length - 1]) n++; return n; };
